@@ -24,8 +24,6 @@ I chose this topic because I wanted to understand whether the distance a car has
 
 I used the **Vehicle Dataset: Used Cars Data from Websites** from Kaggle.
 
-Dataset source: [Vehicle Dataset – Used Cars Data from Websites](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho)
-
 The dataset contains information about used cars, including:
 
 - `name`: Car name
