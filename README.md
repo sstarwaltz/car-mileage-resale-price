@@ -70,13 +70,13 @@ I created two figures in Google Colab to explore the data.
 
 ### Figure 1. Car Mileage vs. Resale Price
 
-![Car Mileage vs. Resale Price](images/figure1.png)
+![Car Mileage vs. Resale Price](images/graph1.png)
 
 This scatter plot compares the kilometers driven by each car with its selling price. Each point represents a car. It helps me observe how resale prices are distributed at different mileage levels and whether there is a possible relationship between the two variables.
 
 ### Figure 2. Additional Data Visualization
 
-![Second Data Visualization](images/figure2.png)
+![Second Data Visualization](images/graph2.png)
 
 This is my second figure from the data analysis. It provides another way to look at the used-car dataset and supports my exploration of the research question.
 
