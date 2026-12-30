@@ -1,5 +1,3 @@
-# car-mileage-resale-price
-The Impact of Car Mileage on Second-Hand Car Resale Prices
 # The Impact of Car Mileage on Second-Hand Car Resale Prices
 
 **Freshman | Bioscience and Biotechnology Student | Python Beginner**
