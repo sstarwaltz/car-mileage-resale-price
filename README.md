@@ -142,7 +142,7 @@ The Jupyter Notebook for this project is available here:
 
 My project demonstration video is available here:
 
-[`video/project_demo.mp4`](video/project_demo.mp4)
+[`video/project_demo.mp4`](video/_video_project_demo.mp4) 
 
 The video demonstrates my GitHub README, Python notebook, graphs, and selected code.
 
