@@ -36,7 +36,7 @@ The dataset contains information about used cars, including:
 
 For my main analysis, I focused on `km_driven` and `selling_price` because these are the two variables related to my research question.
 
-Dataset file: [`data/Car details v3.csv`]
+Dataset file: [Click here to view or download the dataset](data/Car%20details%20v3.csv)
 
 ## 3. Python Tools I Used
 
