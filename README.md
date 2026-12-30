@@ -24,8 +24,6 @@ I chose this topic because I wanted to understand whether the distance a car has
 
 I used the **Vehicle Dataset: Used Cars Data from Websites** from Kaggle.
 
-Dataset source: [Vehicle Dataset – Used Cars Data from Websites](https://www.kaggle.com/datasets/nehalbirla/vehicle-dataset-from-cardekho)
-
 The dataset contains information about used cars, including:
 
 - `name`: Car name
@@ -38,7 +36,7 @@ The dataset contains information about used cars, including:
 
 For my main analysis, I focused on `km_driven` and `selling_price` because these are the two variables related to my research question.
 
-Dataset file: [`data/car_details.csv`](data/car_details.csv)
+Dataset file: [Click here to view or download the dataset](data/Car%20details%20v3.csv)
 
 ## 3. Python Tools I Used
 
@@ -72,13 +70,13 @@ I created two figures in Google Colab to explore the data.
 
 ### Figure 1. Car Mileage vs. Resale Price
 
-![Car Mileage vs. Resale Price](images/figure1.png)
+![Car Mileage vs. Resale Price](images/graph1.png)
 
 This scatter plot compares the kilometers driven by each car with its selling price. Each point represents a car. It helps me observe how resale prices are distributed at different mileage levels and whether there is a possible relationship between the two variables.
 
 ### Figure 2. Additional Data Visualization
 
-![Second Data Visualization](images/figure2.png)
+![Second Data Visualization](images/graph2.png)
 
 This is my second figure from the data analysis. It provides another way to look at the used-car dataset and supports my exploration of the research question.
 
@@ -140,9 +138,7 @@ This was my first experience using Python for data analysis. At first, some part
 
 The Jupyter Notebook for this project is available here:
 
-[`notebook/your_student_id.ipynb`](notebook/your_student_id.ipynb)
-
-You can also add a public Google Colab link here if your notebook is shared online.
+[Click here to view my Python Notebook](notebook/0153B049%20%2814%29.ipynb)
 
 ## 9. Project Demo Video
 
