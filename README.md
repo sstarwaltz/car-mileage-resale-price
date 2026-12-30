@@ -140,8 +140,6 @@ The Jupyter Notebook for this project is available here:
 
 [`notebook/your_student_id.ipynb`](notebook/your_student_id.ipynb)
 
-You can also add a public Google Colab link here if your notebook is shared online.
-
 ## 9. Project Demo Video
 
 My project demonstration video is available here:
